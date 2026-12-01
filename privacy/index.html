@@ -7,10 +7,11 @@
     <meta name="color-scheme" content="dark">
     <title>Privacy Policy · REKAP</title>
     
-<meta name="rekap-build" content="2c3ff8c8fca2">
-<link rel="icon" href="../static/img/brand/favicon.svg" type="image/svg+xml">
+<meta name="rekap-build" content="229576c756c4">
 <link rel="icon" href="../static/img/brand/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../static/img/brand/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="../static/img/brand/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="../site.webmanifest">
 <link rel="canonical" href="https://rekap.app/privacy">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="REKAP">
@@ -38,7 +39,7 @@
 <body class="pg-legal">
 
 <header class="pg-top">
-    <a href="../index.html" class="pg-top-logo" aria-label="REKAP home"><img src="../static/img/brand/rekap-logo.svg" alt="REKAP" width="112" height="28"></a>
+    <a href="../index.html" class="pg-top-logo" aria-label="REKAP home"><picture class="rk-logo-pic"><source media="(max-width: 767px)" type="image/webp" srcset="../static/brand/rekap-takethat-44.webp 1x, ../static/brand/rekap-takethat-44-2x.webp 2x, ../static/brand/rekap-takethat-44-3x.webp 3x" width="54" height="40"><source media="(max-width: 767px)" type="image/png" srcset="../static/brand/rekap-takethat-44.png 1x, ../static/brand/rekap-takethat-44-2x.png 2x, ../static/brand/rekap-takethat-44-3x.png 3x" width="54" height="40"><source type="image/webp" srcset="../static/brand/rekap-plain-40.webp 1x, ../static/brand/rekap-plain-40-2x.webp 2x, ../static/brand/rekap-plain-40-3x.webp 3x" width="78" height="40"><img src="../static/brand/rekap-plain-40.png" srcset="../static/brand/rekap-plain-40.png 1x, ../static/brand/rekap-plain-40-2x.png 2x, ../static/brand/rekap-plain-40-3x.png 3x" width="78" height="40" alt="ReKap" decoding="async"></picture></a>
     <a class="pg-badge" href="../index.html#app-store-soon" data-cta="app-store-header"><img src="../static/img/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
 </header>
 <main class="pg-doc">
@@ -46,7 +47,7 @@
         <a href="../terms/index.html">Terms of Service</a><a href="../privacy/index.html" aria-current="page">Privacy Policy</a><a href="../faq/index.html">FAQ</a><a href="../support/index.html">Support</a>
     </nav>
     <h1>Privacy Policy</h1>
-    <p class="pg-updated">Last updated: <time datetime="2026-11-26">November 26, 2026</time></p>
+    <p class="pg-updated">Last updated: <time datetime="2026-11-28">November 28, 2026</time></p>
     <article class="pg-prose">
         <nav aria-label="On this page">
   <ol>
@@ -77,7 +78,9 @@
   <h2>What we collect</h2>
   <p><strong>Information you give us.</strong></p>
   <ul>
-    <li><strong>Sign-in details:</strong> your email address. REKAP doesn't use passwords. Each time you sign in, we email you a 6-digit code.</li>
+    <li><strong>Sign-in details:</strong> your mobile phone number or your email address. Rekap doesn't use passwords. Each time you sign in, we text you a 6-digit code (or email it, if you sign in with email).</li>
+    <li><strong>Phone number:</strong> if you sign in by text message, your mobile number (US numbers only). We use it only to sign you in and keep your account secure. It isn't shown to other people, and we don't sell it or share it for advertising. Google Firebase sends the code by text and checks it for us, as our service provider (processor).</li>
+    <li><strong>Email (optional):</strong> if you sign in by text message, you can add an email when you set up your account, for receipts and account recovery. We email you a link to confirm it; until you confirm it, it can't be used to sign in and receipts aren't sent to it.</li>
     <li><strong>Account details:</strong> your username, display name and birthdate, and a record that you agreed to our Terms and this Privacy Policy.</li>
     <li><strong>Profile details you choose to add:</strong> a profile photo, bio, a profile link, and your favourite sports and teams.</li>
     <li><strong>Content you post:</strong> your videos (we call them REKAPs), along with their titles and captions, and the comments you write.</li>
@@ -95,7 +98,7 @@
     <li><strong>Notification details:</strong> if you allow notifications on your device, a device token that lets us send notifications to that device, and your notification settings.</li>
     <li><strong>Device and log information:</strong> your IP address, browser and device type, and server logs that record requests to our service (for example, the time of a request and whether it succeeded or failed).</li>
   </ul>
-  <p>We don't ask for your phone number, contacts, precise location or government ID.</p>
+  <p>We don't ask for your contacts, precise location or government ID.</p>
 </section>
 
 <section id="how-we-use">
@@ -152,7 +155,7 @@
   <h2>Who we share it with</h2>
   <p>We don't sell your personal information, and we don't "share" it for cross-context behavioural advertising (as those terms are used in US state privacy laws). We share information only in these situations:</p>
   <ul>
-    <li><strong>Service providers:</strong> companies that help us run REKAP, such as Amazon Web Services, which provides our hosting, database, video storage and processing, live video and automated content moderation, and sends our emails (including sign-in codes); Stripe, which processes payments for tips and Live tickets; and Apple, which delivers push notifications to your iPhone. They may use your information only to provide services to us, except that Stripe also handles payment information under its own privacy policy.</li>
+    <li><strong>Service providers:</strong> companies that help us run REKAP, such as Amazon Web Services, which provides our hosting, database, video storage and processing, live video and automated content moderation, and sends our emails (including sign-in codes); Google, whose Firebase Authentication texts sign-in codes and checks them, using Google reCAPTCHA on the sign-in page to block automated requests; Stripe, which processes payments for tips and Live tickets; and Apple, which delivers push notifications to your iPhone. They may use your information only to provide services to us, except that Stripe also handles payment information under its own privacy policy.</li>
     <li><strong>Other users:</strong> the public information described above, and messages with the people you are chatting with.</li>
     <li><strong>Legal and safety reasons:</strong> when we believe in good faith that it's required by law or legal process, or needed to protect the safety of any person, to address fraud or abuse, or to protect the rights of Hotake, LLC and our users. This includes reports to NCMEC.</li>
     <li><strong>Business changes:</strong> if Hotake, LLC is involved in a merger, acquisition or sale of assets, your information may be transferred as part of that deal, and this policy will continue to apply to it.</li>

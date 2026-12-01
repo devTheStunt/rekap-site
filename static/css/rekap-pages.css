@@ -13,7 +13,7 @@ img { max-width: 100%; }
 
 .pg-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: max(env(safe-area-inset-top), 14px) 20px 14px;
     max-width: 1120px; width: 100%; margin: 0 auto; }
-.pg-top-logo img { display: block; height: 26px; width: auto; }
+.pg-top-logo img { display: block; height: 40px; width: auto; }   /* PLAIN 78x40; fits the 44px row: header stays 72px */
 .pg-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; border-radius: 999px;
     font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; }
 .pg-btn-ghost { border: 1px solid var(--line); background: rgba(255,255,255,.04); }
@@ -55,7 +55,7 @@ img { max-width: 100%; }
 @keyframes pg-nav-solid { to { background: rgba(11,11,11,.78); border-bottom-color: rgba(255,255,255,.08);
     -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); } }
 .pg-nav-logo { justify-self: start; display: inline-flex; align-items: center; min-height: 44px; }
-.pg-nav-logo img { display: block; height: 28px; width: auto; }
+.pg-nav-logo img { display: block; height: 40px; width: auto; }   /* PLAIN 78x40 inside the fixed 64px header */
 .pg-nav-links { display: none; gap: 4px; }
 .pg-nav-links a, .pg-nav-text { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 999px;
     font-size: 15px; font-weight: 600; text-decoration: none; color: rgba(255,255,255,.86); }
@@ -66,9 +66,16 @@ img { max-width: 100%; }
 .pg-nav-pill:hover { filter: brightness(1.06); }
 @media (max-width: 759px) {
     .pg-nav { gap: 8px; padding-left: max(14px, env(safe-area-inset-left)); padding-right: max(10px, env(safe-area-inset-right)); }
-    .pg-nav-logo img { height: 24px; }
     .pg-nav-text { padding: 0 8px; font-size: 14px; }
     .pg-nav-pill { font-size: 14px; }
+}
+/* Rekap logo: PLAIN from 768px up, TAKE THAT below 768px (<picture> in templatetags/rekap_logo.py).
+   On phone widths the bar behind TAKE THAT is solid #000, like the iOS splash and app icon. */
+@media (max-width: 767px) {
+    .pg-nav { background: #000; animation: none; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+    .pg-nav-logo img { height: 40px; }
+    .pg-top { background: #000; max-width: none; }
+    .pg-top-logo img, .pg-top-center .pg-top-logo img { height: 40px; }
 }
 .pg-nav-burger { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; color: #fff; }
 .pg-nav-burger .pg-ic { width: 24px; height: 24px; }
@@ -166,7 +173,10 @@ img { max-width: 100%; }
 .pg-final { max-width: 1120px; margin: 56px auto 48px; padding: 40px 12px; text-align: center; border-radius: 28px;
     background: radial-gradient(80% 120% at 50% 0%, rgba(255,115,0,.28), transparent 70%), var(--card); border: 1px solid rgba(255,115,0,.25);
     width: calc(100% - 32px); scroll-margin-top: 24px; }
-.pg-final img[alt=""] { width: 64px; height: 64px; filter: drop-shadow(0 10px 30px rgba(255,115,0,.45)); }
+.pg-final-logo img, .pg-hero-logo img { display: block; height: auto; margin: 0 auto; }
+.pg-final-logo img { width: 160px; }
+.pg-hero-logo { margin: 0 auto 14px; }
+.pg-hero-logo img { width: 200px; }
 .pg-final h2 { font-size: clamp(26px, 7vw, 40px); line-height: 1.1; letter-spacing: -.02em; margin: 14px 0 8px; font-weight: 900; }
 .pg-final .pg-lede { margin-bottom: 22px; }
 
@@ -190,6 +200,7 @@ img { max-width: 100%; }
 }
 @media (min-width: 1000px) {
     .pg-rev { padding-top: 32px; }
+    .pg-hero-logo img { width: 260px; }
     .pg-rev-sub { max-width: 640px; }
     .pg-rev-art { width: 460px; }
     .pg-every { padding: 64px 20px 56px; }
@@ -245,3 +256,9 @@ img { max-width: 100%; }
 .pg-pay-small { font-size: 13px; color: var(--muted); }
 .pg-pay-price { font-size: 32px; font-weight: 900; margin: 8px 0 16px; }
 .pg-pay-price span { font-size: 14px; font-weight: 600; color: var(--muted); margin-left: 8px; }
+
+/* 404: TAKE THAT as the big brand moment. */
+.pg-notfound { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 32px 20px 64px; text-align: center; }
+.pg-notfound-logo img { display: block; width: 240px; height: auto; margin: 0 auto 8px; }
+.pg-notfound h1 { margin: 0; font-size: clamp(26px, 7vw, 36px); font-weight: 900; letter-spacing: -.02em; }
+.pg-notfound p { margin: 0 0 12px; color: rgba(255,255,255,.72); }
